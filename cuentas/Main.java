@@ -15,6 +15,7 @@ public class Main
        
         saldoActual = cuenta1.estado(); 
         System.out.println("El saldo actual es " + saldoActual ); 
+        System.out.println("Fin del programa");
     } 
 
     private static void operaciones(CCuenta cuenta1, double cantidadRetiro, double cantidadIngreso) 
